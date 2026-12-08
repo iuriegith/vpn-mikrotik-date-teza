@@ -1,0 +1,74 @@
+[
+ {
+  "tag": "T1",
+  "dir": "fwd",
+  "frame": 1280,
+  "rate_mbps": 50.0,
+  "loss_pct": 0,
+  "recv_mbps": 49.999,
+  "sender_cpu_pct": 15.3,
+  "t_start": 1794600195.68,
+  "t_end": 1794600255.71,
+  "cpu_file": "cpu_T1_fwd_1280_50M.json"
+ },
+ {
+  "tag": "T1",
+  "dir": "fwd",
+  "frame": 1280,
+  "rate_mbps": 100.0,
+  "loss_pct": 0,
+  "recv_mbps": 99.996,
+  "sender_cpu_pct": 29.8,
+  "t_start": 1794600262.89,
+  "t_end": 1794600322.92,
+  "cpu_file": "cpu_T1_fwd_1280_100M.json"
+ },
+ {
+  "tag": "T1",
+  "dir": "fwd",
+  "frame": 1280,
+  "rate_mbps": 200.0,
+  "loss_pct": 35.808438996981664,
+  "recv_mbps": 128.278,
+  "sender_cpu_pct": 34.9,
+  "t_start": 1794600331.2,
+  "t_end": 1794600391.28,
+  "cpu_file": "cpu_T1_fwd_1280_200M.json"
+ },
+ {
+  "tag": "T1",
+  "dir": "rev",
+  "frame": 1280,
+  "rate_mbps": 50.0,
+  "loss_pct": 0,
+  "recv_mbps": 50.001,
+  "sender_cpu_pct": 13.0,
+  "t_start": 1794600396.79,
+  "t_end": 1794600456.81,
+  "cpu_file": "cpu_T1_rev_1280_50M.json"
+ },
+ {
+  "tag": "T1",
+  "dir": "rev",
+  "frame": 1280,
+  "rate_mbps": 100.0,
+  "loss_pct": 0,
+  "recv_mbps": 100.002,
+  "sender_cpu_pct": 26.6,
+  "t_start": 1794600462.31,
+  "t_end": 1794600522.33,
+  "cpu_file": "cpu_T1_rev_1280_100M.json"
+ },
+ {
+  "tag": "T1",
+  "dir": "rev",
+  "frame": 1280,
+  "rate_mbps": 200.0,
+  "loss_pct": 51.53778887783819,
+  "recv_mbps": 96.928,
+  "sender_cpu_pct": 40.8,
+  "t_start": 1794600527.83,
+  "t_end": 1794600587.91,
+  "cpu_file": "cpu_T1_rev_1280_200M.json"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "tag": "T1",
+  "dir": "fwd",
+  "frame": 512,
+  "base_rate_mbps": 46.19,
+  "overload_s": 60,
+  "last_loss_at_s": 122.0,
+  "recovery_s": 62.0,
+  "total_s": 150,
+  "lost_after_overload": -3,
+  "clean_last_30s": true
+ },
+ {
+  "tag": "T1",
+  "dir": "rev",
+  "frame": 512,
+  "base_rate_mbps": 37.87,
+  "overload_s": 60,
+  "last_loss_at_s": 90.9,
+  "recovery_s": 30.9,
+  "total_s": 150,
+  "lost_after_overload": 39,
+  "clean_last_30s": true
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "tag": "T1",
+  "frame": 64,
+  "burst_pkts": 10,
+  "reps": 10,
+  "avg_mbps": 2.55,
+  "lost_total": 2
+ },
+ {
+  "tag": "T1",
+  "frame": 512,
+  "burst_pkts": 10,
+  "reps": 10,
+  "avg_mbps": 46.19,
+  "lost_total": 2
+ }
+]
