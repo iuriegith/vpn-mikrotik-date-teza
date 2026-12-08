@@ -1,0 +1,685 @@
+{
+ "data": "2026-11-15T15:18:17",
+ "gazda": "Vostro",
+ "kernel": "7.0.0-43-generic",
+ "interfata": "enp3s0",
+ "mod": "aplicare",
+ "stare_inainte": {
+  "driver": {
+   "driver": "r8169",
+   "version": "7.0.0-43-generic",
+   "firmware-version": "rtl_nic/rtl8168e-2.fw",
+   "expansion-rom-version": "",
+   "bus-info": "0000:05:00.0",
+   "supports-statistics": "yes",
+   "supports-test": "no",
+   "supports-eeprom-access": "no",
+   "supports-register-dump": "yes",
+   "supports-priv-flags": "no"
+  },
+  "link": {
+   "Speed": "1000Mb/s",
+   "Duplex": "Full",
+   "Auto-negotiation": "on",
+   "Link detected": "yes"
+  },
+  "features": {
+   "rx-checksumming": {
+    "value": "on",
+    "fixed": false
+   },
+   "tx-checksumming": {
+    "value": "on",
+    "fixed": false
+   },
+   "tx-checksum-ipv4": {
+    "value": "on",
+    "fixed": false
+   },
+   "tx-checksum-ip-generic": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-checksum-ipv6": {
+    "value": "on",
+    "fixed": false
+   },
+   "tx-checksum-fcoe-crc": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-checksum-sctp": {
+    "value": "off",
+    "fixed": true
+   },
+   "scatter-gather": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-scatter-gather": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-scatter-gather-fraglist": {
+    "value": "off",
+    "fixed": true
+   },
+   "tcp-segmentation-offload": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-tcp-segmentation": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-tcp-ecn-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-tcp-mangleid-segmentation": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-tcp6-segmentation": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-tcp-accecn-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "generic-segmentation-offload": {
+    "value": "off",
+    "fixed": false
+   },
+   "generic-receive-offload": {
+    "value": "off",
+    "fixed": false
+   },
+   "large-receive-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-vlan-offload": {
+    "value": "on",
+    "fixed": false
+   },
+   "tx-vlan-offload": {
+    "value": "on",
+    "fixed": false
+   },
+   "ntuple-filters": {
+    "value": "off",
+    "fixed": true
+   },
+   "receive-hashing": {
+    "value": "off",
+    "fixed": true
+   },
+   "highdma": {
+    "value": "on",
+    "fixed": true
+   },
+   "rx-vlan-filter": {
+    "value": "off",
+    "fixed": true
+   },
+   "vlan-challenged": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-gso-robust": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-fcoe-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-gre-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-gre-csum-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-ipxip4-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-ipxip6-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-udp_tnl-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-udp_tnl-csum-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-gso-partial": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-tunnel-remcsum-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-sctp-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-esp-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-udp-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-gso-list": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-nocache-copy": {
+    "value": "off",
+    "fixed": false
+   },
+   "loopback": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-fcs": {
+    "value": "off",
+    "fixed": false
+   },
+   "rx-all": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-vlan-stag-hw-insert": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-vlan-stag-hw-parse": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-vlan-stag-filter": {
+    "value": "off",
+    "fixed": true
+   },
+   "l2-fwd-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "hw-tc-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "esp-hw-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "esp-tx-csum-hw-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-udp_tunnel-port-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "tls-hw-tx-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "tls-hw-rx-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-gro-hw": {
+    "value": "off",
+    "fixed": true
+   },
+   "tls-hw-record": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-gro-list": {
+    "value": "off",
+    "fixed": false
+   },
+   "macsec-hw-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-udp-gro-forwarding": {
+    "value": "off",
+    "fixed": false
+   },
+   "hsr-tag-ins-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "hsr-tag-rm-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "hsr-fwd-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "hsr-dup-offload": {
+    "value": "off",
+    "fixed": true
+   }
+  },
+  "coalesce": {
+   "rx-usecs": 0,
+   "rx-frames": 1,
+   "tx-usecs": 0,
+   "tx-frames": 1
+  },
+  "ring": {
+   "maximum": {
+    "RX": 256,
+    "TX": 256
+   },
+   "current": {
+    "RX": 256,
+    "TX": 256
+   }
+  }
+ },
+ "comenzi": [
+  {
+   "cmd": "ethtool -K enp3s0 gro off",
+   "rc": 0,
+   "err": ""
+  },
+  {
+   "cmd": "ethtool -K enp3s0 gso off",
+   "rc": 0,
+   "err": ""
+  },
+  {
+   "cmd": "ethtool -K enp3s0 tso off",
+   "rc": 0,
+   "err": ""
+  },
+  {
+   "cmd": "ethtool -K enp3s0 lro off",
+   "rc": 0,
+   "err": ""
+  },
+  {
+   "cmd": "ethtool -C enp3s0 adaptive-rx off adaptive-tx off",
+   "rc": 1,
+   "err": "netlink error: cannot modify an unsupported parameter (offset 36)\nnetlink error: Invalid argument"
+  },
+  {
+   "cmd": "ethtool -C enp3s0 rx-usecs 0",
+   "rc": 0,
+   "err": ""
+  },
+  {
+   "cmd": "ethtool -C enp3s0 tx-usecs 0",
+   "rc": 0,
+   "err": ""
+  },
+  {
+   "cmd": "ethtool -C enp3s0 rx-frames 1",
+   "rc": 0,
+   "err": ""
+  },
+  {
+   "cmd": "ethtool -C enp3s0 tx-frames 1",
+   "rc": 0,
+   "err": ""
+  }
+ ],
+ "stare_dupa": {
+  "driver": {
+   "driver": "r8169",
+   "version": "7.0.0-43-generic",
+   "firmware-version": "rtl_nic/rtl8168e-2.fw",
+   "expansion-rom-version": "",
+   "bus-info": "0000:05:00.0",
+   "supports-statistics": "yes",
+   "supports-test": "no",
+   "supports-eeprom-access": "no",
+   "supports-register-dump": "yes",
+   "supports-priv-flags": "no"
+  },
+  "link": {
+   "Speed": "1000Mb/s",
+   "Duplex": "Full",
+   "Auto-negotiation": "on",
+   "Link detected": "yes"
+  },
+  "features": {
+   "rx-checksumming": {
+    "value": "on",
+    "fixed": false
+   },
+   "tx-checksumming": {
+    "value": "on",
+    "fixed": false
+   },
+   "tx-checksum-ipv4": {
+    "value": "on",
+    "fixed": false
+   },
+   "tx-checksum-ip-generic": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-checksum-ipv6": {
+    "value": "on",
+    "fixed": false
+   },
+   "tx-checksum-fcoe-crc": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-checksum-sctp": {
+    "value": "off",
+    "fixed": true
+   },
+   "scatter-gather": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-scatter-gather": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-scatter-gather-fraglist": {
+    "value": "off",
+    "fixed": true
+   },
+   "tcp-segmentation-offload": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-tcp-segmentation": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-tcp-ecn-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-tcp-mangleid-segmentation": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-tcp6-segmentation": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-tcp-accecn-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "generic-segmentation-offload": {
+    "value": "off",
+    "fixed": false
+   },
+   "generic-receive-offload": {
+    "value": "off",
+    "fixed": false
+   },
+   "large-receive-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-vlan-offload": {
+    "value": "on",
+    "fixed": false
+   },
+   "tx-vlan-offload": {
+    "value": "on",
+    "fixed": false
+   },
+   "ntuple-filters": {
+    "value": "off",
+    "fixed": true
+   },
+   "receive-hashing": {
+    "value": "off",
+    "fixed": true
+   },
+   "highdma": {
+    "value": "on",
+    "fixed": true
+   },
+   "rx-vlan-filter": {
+    "value": "off",
+    "fixed": true
+   },
+   "vlan-challenged": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-gso-robust": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-fcoe-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-gre-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-gre-csum-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-ipxip4-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-ipxip6-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-udp_tnl-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-udp_tnl-csum-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-gso-partial": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-tunnel-remcsum-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-sctp-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-esp-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-udp-segmentation": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-gso-list": {
+    "value": "off",
+    "fixed": true
+   },
+   "tx-nocache-copy": {
+    "value": "off",
+    "fixed": false
+   },
+   "loopback": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-fcs": {
+    "value": "off",
+    "fixed": false
+   },
+   "rx-all": {
+    "value": "off",
+    "fixed": false
+   },
+   "tx-vlan-stag-hw-insert": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-vlan-stag-hw-parse": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-vlan-stag-filter": {
+    "value": "off",
+    "fixed": true
+   },
+   "l2-fwd-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "hw-tc-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "esp-hw-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "esp-tx-csum-hw-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-udp_tunnel-port-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "tls-hw-tx-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "tls-hw-rx-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-gro-hw": {
+    "value": "off",
+    "fixed": true
+   },
+   "tls-hw-record": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-gro-list": {
+    "value": "off",
+    "fixed": false
+   },
+   "macsec-hw-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "rx-udp-gro-forwarding": {
+    "value": "off",
+    "fixed": false
+   },
+   "hsr-tag-ins-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "hsr-tag-rm-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "hsr-fwd-offload": {
+    "value": "off",
+    "fixed": true
+   },
+   "hsr-dup-offload": {
+    "value": "off",
+    "fixed": true
+   }
+  },
+  "coalesce": {
+   "rx-usecs": 0,
+   "rx-frames": 1,
+   "tx-usecs": 0,
+   "tx-frames": 1
+  },
+  "ring": {
+   "maximum": {
+    "RX": 256,
+    "TX": 256
+   },
+   "current": {
+    "RX": 256,
+    "TX": 256
+   }
+  }
+ },
+ "verificare": {
+  "gro": {
+   "required": "off",
+   "found": "off",
+   "fixed": false,
+   "ok": true
+  },
+  "gso": {
+   "required": "off",
+   "found": "off",
+   "fixed": false,
+   "ok": true
+  },
+  "tso": {
+   "required": "off",
+   "found": "off",
+   "fixed": false,
+   "ok": true
+  },
+  "lro": {
+   "required": "off",
+   "found": "off",
+   "fixed": true,
+   "ok": true
+  },
+  "adaptive-rx": {
+   "required": "off",
+   "found": null,
+   "ok": null
+  },
+  "adaptive-tx": {
+   "required": "off",
+   "found": null,
+   "ok": null
+  },
+  "rx-usecs": {
+   "required": "minim (0, cel mult 1)",
+   "found": 0,
+   "ok": true
+  },
+  "tx-usecs": {
+   "required": "minim (0, cel mult 1)",
+   "found": 0,
+   "ok": true
+  },
+  "_conform": true,
+  "_nesuportat_de_driver": [
+   "adaptive-rx",
+   "adaptive-tx"
+  ]
+ }
+}
