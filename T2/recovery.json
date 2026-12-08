@@ -1,0 +1,14 @@
+[
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 512,
+  "base_rate_mbps": 24.81,
+  "overload_s": 60,
+  "last_loss_at_s": 61.0,
+  "recovery_s": 1.0,
+  "total_s": 150,
+  "lost_after_overload": 3,
+  "clean_last_30s": true
+ }
+]

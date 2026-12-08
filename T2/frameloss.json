@@ -1,0 +1,542 @@
+[
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 64,
+  "load_pct": 100,
+  "rate_mbps": 214.29,
+  "loss_pct": 90.5217543699426,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 64,
+  "load_pct": 90,
+  "rate_mbps": 192.86,
+  "loss_pct": 88.85744004529727,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 64,
+  "load_pct": 80,
+  "rate_mbps": 171.43,
+  "loss_pct": 91.97010742015466,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 64,
+  "load_pct": 70,
+  "rate_mbps": 150.0,
+  "loss_pct": 89.6841383957442,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 64,
+  "load_pct": 60,
+  "rate_mbps": 128.57,
+  "loss_pct": 90.1177514043008,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 64,
+  "load_pct": 50,
+  "rate_mbps": 107.14,
+  "loss_pct": 91.4886335218741,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 64,
+  "load_pct": 40,
+  "rate_mbps": 85.71,
+  "loss_pct": 90.65875122884815,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 64,
+  "load_pct": 30,
+  "rate_mbps": 64.29,
+  "loss_pct": 79.84002544626173,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 64,
+  "load_pct": 20,
+  "rate_mbps": 42.86,
+  "loss_pct": 92.36990856651754,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 64,
+  "load_pct": 10,
+  "rate_mbps": 21.43,
+  "loss_pct": 88.251064465543,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 64,
+  "load_pct": 100,
+  "rate_mbps": 214.29,
+  "loss_pct": 79.90945173623656,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 64,
+  "load_pct": 90,
+  "rate_mbps": 192.86,
+  "loss_pct": 85.06803110690726,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 64,
+  "load_pct": 80,
+  "rate_mbps": 171.43,
+  "loss_pct": 74.7057080804297,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 64,
+  "load_pct": 70,
+  "rate_mbps": 150.0,
+  "loss_pct": 83.2716947379661,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 64,
+  "load_pct": 60,
+  "rate_mbps": 128.57,
+  "loss_pct": 83.9658777396515,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 64,
+  "load_pct": 50,
+  "rate_mbps": 107.14,
+  "loss_pct": 78.2899313857307,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 64,
+  "load_pct": 40,
+  "rate_mbps": 85.71,
+  "loss_pct": 74.82842287572484,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 64,
+  "load_pct": 30,
+  "rate_mbps": 64.29,
+  "loss_pct": 52.529520228524,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 64,
+  "load_pct": 20,
+  "rate_mbps": 42.86,
+  "loss_pct": 76.5370152079393,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 64,
+  "load_pct": 10,
+  "rate_mbps": 21.43,
+  "loss_pct": 77.6313104700831,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 512,
+  "load_pct": 100,
+  "rate_mbps": 875.94,
+  "loss_pct": 91.71173667753573,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 512,
+  "load_pct": 90,
+  "rate_mbps": 788.35,
+  "loss_pct": 93.1180724864198,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 512,
+  "load_pct": 80,
+  "rate_mbps": 700.75,
+  "loss_pct": 93.0481958490756,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 512,
+  "load_pct": 70,
+  "rate_mbps": 613.16,
+  "loss_pct": 93.02253387797387,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 512,
+  "load_pct": 60,
+  "rate_mbps": 525.56,
+  "loss_pct": 87.32645409476656,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 512,
+  "load_pct": 50,
+  "rate_mbps": 437.97,
+  "loss_pct": 90.6996941691254,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 512,
+  "load_pct": 40,
+  "rate_mbps": 350.38,
+  "loss_pct": 87.9517335193174,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 512,
+  "load_pct": 30,
+  "rate_mbps": 262.78,
+  "loss_pct": 83.0400565565524,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 512,
+  "load_pct": 20,
+  "rate_mbps": 175.19,
+  "loss_pct": 71.6107100487836,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 512,
+  "load_pct": 10,
+  "rate_mbps": 87.59,
+  "loss_pct": 42.78167115902965,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 512,
+  "load_pct": 100,
+  "rate_mbps": 875.94,
+  "loss_pct": 82.98303552805395,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 512,
+  "load_pct": 90,
+  "rate_mbps": 788.35,
+  "loss_pct": 89.18589395678637,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 512,
+  "load_pct": 80,
+  "rate_mbps": 700.75,
+  "loss_pct": 88.00421104856954,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 512,
+  "load_pct": 70,
+  "rate_mbps": 613.16,
+  "loss_pct": 89.38918548168516,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 512,
+  "load_pct": 60,
+  "rate_mbps": 525.56,
+  "loss_pct": 89.5137663414625,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 512,
+  "load_pct": 50,
+  "rate_mbps": 437.97,
+  "loss_pct": 43.6734015388927,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 512,
+  "load_pct": 40,
+  "rate_mbps": 350.38,
+  "loss_pct": 90.2297048795455,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 512,
+  "load_pct": 30,
+  "rate_mbps": 262.78,
+  "loss_pct": 71.61977371442616,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 512,
+  "load_pct": 20,
+  "rate_mbps": 175.19,
+  "loss_pct": 84.4064332843293,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 512,
+  "load_pct": 10,
+  "rate_mbps": 87.59,
+  "loss_pct": 52.096519615252156,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 1280,
+  "load_pct": 100,
+  "rate_mbps": 949.23,
+  "loss_pct": 92.64734062099143,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 1280,
+  "load_pct": 90,
+  "rate_mbps": 854.31,
+  "loss_pct": 91.18472813524696,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 1280,
+  "load_pct": 80,
+  "rate_mbps": 759.38,
+  "loss_pct": 90.61637139841194,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 1280,
+  "load_pct": 70,
+  "rate_mbps": 664.46,
+  "loss_pct": 89.0728252980768,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 1280,
+  "load_pct": 60,
+  "rate_mbps": 569.54,
+  "loss_pct": 86.5631305799783,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 1280,
+  "load_pct": 50,
+  "rate_mbps": 474.62,
+  "loss_pct": 83.96601332566057,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 1280,
+  "load_pct": 40,
+  "rate_mbps": 379.69,
+  "loss_pct": 80.2567805838554,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 1280,
+  "load_pct": 30,
+  "rate_mbps": 284.77,
+  "loss_pct": 73.5624872169087,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 1280,
+  "load_pct": 20,
+  "rate_mbps": 189.85,
+  "loss_pct": 58.39530620999857,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "fwd",
+  "frame": 1280,
+  "load_pct": 10,
+  "rate_mbps": 94.92,
+  "loss_pct": 16.56032849568321,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 1280,
+  "load_pct": 100,
+  "rate_mbps": 949.23,
+  "loss_pct": 92.33347108990495,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 1280,
+  "load_pct": 90,
+  "rate_mbps": 854.31,
+  "loss_pct": 81.27900221210908,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 1280,
+  "load_pct": 80,
+  "rate_mbps": 759.38,
+  "loss_pct": 91.12939281447014,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 1280,
+  "load_pct": 70,
+  "rate_mbps": 664.46,
+  "loss_pct": 90.54436979311888,
+  "limited": true
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 1280,
+  "load_pct": 60,
+  "rate_mbps": 569.54,
+  "loss_pct": 47.056927582587456,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 1280,
+  "load_pct": 50,
+  "rate_mbps": 474.62,
+  "loss_pct": 85.5354009060317,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 1280,
+  "load_pct": 40,
+  "rate_mbps": 379.69,
+  "loss_pct": 83.61129115015055,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 1280,
+  "load_pct": 30,
+  "rate_mbps": 284.77,
+  "loss_pct": 81.950380218838,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 1280,
+  "load_pct": 20,
+  "rate_mbps": 189.85,
+  "loss_pct": 70.50216850608636,
+  "limited": false
+ },
+ {
+  "tag": "T2",
+  "dir": "rev",
+  "frame": 1280,
+  "load_pct": 10,
+  "rate_mbps": 94.92,
+  "loss_pct": 27.5847496523069,
+  "limited": false
+ }
+]

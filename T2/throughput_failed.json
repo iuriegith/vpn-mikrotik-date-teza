@@ -1,0 +1,7 @@
+[
+ {
+  "frame": 512,
+  "dir": "rev",
+  "eroare": "iperf3 a eșuat de 5 ori: clientul iperf3 s-a blocat (nicio încheiere după 40 s)"
+ }
+]
