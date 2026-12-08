@@ -1,0 +1,114 @@
+[
+ {
+  "tag": "B0",
+  "frame": 64,
+  "burst_pkts": 10,
+  "reps": 10,
+  "avg_mbps": 10.044,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 64,
+  "burst_pkts": 25,
+  "reps": 10,
+  "avg_mbps": 10.044,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 64,
+  "burst_pkts": 50,
+  "reps": 10,
+  "avg_mbps": 10.044,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 64,
+  "burst_pkts": 100,
+  "reps": 10,
+  "avg_mbps": 10.044,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 64,
+  "burst_pkts": 250,
+  "reps": 10,
+  "avg_mbps": 10.044,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 64,
+  "burst_pkts": 500,
+  "reps": 10,
+  "avg_mbps": 10.044,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 64,
+  "burst_pkts": 1000,
+  "reps": 10,
+  "avg_mbps": 10.044,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 512,
+  "burst_pkts": 10,
+  "reps": 10,
+  "avg_mbps": 218.975,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 512,
+  "burst_pkts": 25,
+  "reps": 10,
+  "avg_mbps": 218.975,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 512,
+  "burst_pkts": 50,
+  "reps": 10,
+  "avg_mbps": 218.975,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 512,
+  "burst_pkts": 100,
+  "reps": 10,
+  "avg_mbps": 218.975,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 512,
+  "burst_pkts": 250,
+  "reps": 10,
+  "avg_mbps": 218.975,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 512,
+  "burst_pkts": 500,
+  "reps": 10,
+  "avg_mbps": 218.975,
+  "lost_total": 0
+ },
+ {
+  "tag": "B0",
+  "frame": 512,
+  "burst_pkts": 1000,
+  "reps": 10,
+  "avg_mbps": 218.975,
+  "lost_total": 0
+ }
+]

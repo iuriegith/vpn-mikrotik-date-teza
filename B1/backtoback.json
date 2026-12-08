@@ -1,0 +1,74 @@
+[
+ {
+  "tag": "B1",
+  "frame": 64,
+  "burst_pkts": 10,
+  "reps": 10,
+  "avg_mbps": 8.828,
+  "lost_total": 0
+ },
+ {
+  "tag": "B1",
+  "frame": 64,
+  "burst_pkts": 25,
+  "reps": 10,
+  "avg_mbps": 8.828,
+  "lost_total": 0
+ },
+ {
+  "tag": "B1",
+  "frame": 64,
+  "burst_pkts": 50,
+  "reps": 10,
+  "avg_mbps": 8.828,
+  "lost_total": 0
+ },
+ {
+  "tag": "B1",
+  "frame": 64,
+  "burst_pkts": 100,
+  "reps": 10,
+  "avg_mbps": 8.828,
+  "lost_total": 0
+ },
+ {
+  "tag": "B1",
+  "frame": 64,
+  "burst_pkts": 250,
+  "reps": 10,
+  "avg_mbps": 8.828,
+  "lost_total": 1
+ },
+ {
+  "tag": "B1",
+  "frame": 512,
+  "burst_pkts": 10,
+  "reps": 10,
+  "avg_mbps": 212.969,
+  "lost_total": 0
+ },
+ {
+  "tag": "B1",
+  "frame": 512,
+  "burst_pkts": 25,
+  "reps": 10,
+  "avg_mbps": 212.969,
+  "lost_total": 0
+ },
+ {
+  "tag": "B1",
+  "frame": 512,
+  "burst_pkts": 50,
+  "reps": 10,
+  "avg_mbps": 212.969,
+  "lost_total": 0
+ },
+ {
+  "tag": "B1",
+  "frame": 512,
+  "burst_pkts": 100,
+  "reps": 10,
+  "avg_mbps": 212.969,
+  "lost_total": 2
+ }
+]
