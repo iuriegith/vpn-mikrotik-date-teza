@@ -1,0 +1,22 @@
+[
+ {
+  "tag": "T4_FB",
+  "pmtu": 1446,
+  "pmtu_a_to_b": 1446,
+  "pmtu_b_to_a": 1446,
+  "rtt_min_ms": 1.18,
+  "rtt_avg_ms": 1.603,
+  "note": ""
+ },
+ {
+  "tag": "T4_FB",
+  "pmtu": 1446,
+  "pmtu_a_to_b": 1446,
+  "pmtu_b_to_a": 1446,
+  "rtt_min_ms": 1.18,
+  "rtt_avg_ms": 1.603,
+  "note": "",
+  "bb_payload_mbps": 82.115,
+  "bb_l1_mbps": 85.9
+ }
+]

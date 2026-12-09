@@ -1,0 +1,34 @@
+[
+ {
+  "tag": "T1_FB",
+  "dir": "rev",
+  "frame": 1438,
+  "rate_mbps": 119.342,
+  "rep": 0,
+  "loss_pct": 0,
+  "recv_mbps": 119.349,
+  "jitter_ms": 0.1365770146953511,
+  "tester_cpu": 4.2,
+  "sender_cpu_pct": 27.6,
+  "cpu_client_pct": 9.5,
+  "cpu_server_pct": 27.6,
+  "t_start": 1795969765.04,
+  "t_end": 1795969795.06
+ },
+ {
+  "tag": "T1_FB",
+  "dir": "fwd",
+  "frame": 1438,
+  "rate_mbps": 141.718,
+  "rep": 0,
+  "loss_pct": 0,
+  "recv_mbps": 141.707,
+  "jitter_ms": 0.14594331641904842,
+  "tester_cpu": 14.9,
+  "sender_cpu_pct": 26.8,
+  "cpu_client_pct": 26.8,
+  "cpu_server_pct": 11.1,
+  "t_start": 1795969922.38,
+  "t_end": 1795969952.4
+ }
+]

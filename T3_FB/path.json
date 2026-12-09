@@ -1,0 +1,22 @@
+[
+ {
+  "tag": "T3_FB",
+  "pmtu": 1438,
+  "pmtu_a_to_b": 1438,
+  "pmtu_b_to_a": 1438,
+  "rtt_min_ms": 1.07,
+  "rtt_avg_ms": 1.561,
+  "note": ""
+ },
+ {
+  "tag": "T3_FB",
+  "pmtu": 1438,
+  "pmtu_a_to_b": 1438,
+  "pmtu_b_to_a": 1438,
+  "rtt_min_ms": 1.07,
+  "rtt_avg_ms": 1.561,
+  "note": "",
+  "bb_payload_mbps": 67.168,
+  "bb_l1_mbps": 70.3
+ }
+]

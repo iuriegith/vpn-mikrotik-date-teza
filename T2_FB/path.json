@@ -1,0 +1,22 @@
+[
+ {
+  "tag": "T2_FB",
+  "pmtu": 1438,
+  "pmtu_a_to_b": 1438,
+  "pmtu_b_to_a": 1438,
+  "rtt_min_ms": 1.21,
+  "rtt_avg_ms": 1.558,
+  "note": ""
+ },
+ {
+  "tag": "T2_FB",
+  "pmtu": 1438,
+  "pmtu_a_to_b": 1438,
+  "pmtu_b_to_a": 1438,
+  "rtt_min_ms": 1.21,
+  "rtt_avg_ms": 1.558,
+  "note": "",
+  "bb_payload_mbps": 74.632,
+  "bb_l1_mbps": 78.1
+ }
+]

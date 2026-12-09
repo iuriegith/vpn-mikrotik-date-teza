@@ -1,0 +1,14 @@
+{
+ "tag": "B1_FB",
+ "data": "2026-12-01T17:11:17",
+ "gazda": "Vostro",
+ "kernel": "7.0.0-43-generic",
+ "iperf3": "iperf 3.20 (cJSON 1.7.15)",
+ "routeros": "7.25.1",
+ "server": "192.168.20.10",
+ "nota": "",
+ "nic": [
+  "Speed: 1000Mb/s",
+  "Duplex: Full"
+ ]
+}

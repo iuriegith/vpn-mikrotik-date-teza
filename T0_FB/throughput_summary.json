@@ -1,0 +1,34 @@
+[
+ {
+  "tag": "T0_FB",
+  "dir": "rev",
+  "frame": 1498,
+  "payload": 1452,
+  "thr_payload_mbps": 717.462,
+  "pps": 61764,
+  "l1_mbps": 750.1,
+  "mean_recv_mbps": 717.242,
+  "cv_pct": 0.0,
+  "tester_limited": true,
+  "capped_at_B0_limit": false,
+  "sender_cpu_pct": 87.7,
+  "parallel": 1,
+  "validated": true
+ },
+ {
+  "tag": "T0_FB",
+  "dir": "fwd",
+  "frame": 1498,
+  "payload": 1452,
+  "thr_payload_mbps": 889.266,
+  "pps": 76555,
+  "l1_mbps": 929.7,
+  "mean_recv_mbps": 885.15,
+  "cv_pct": 0.0,
+  "tester_limited": false,
+  "capped_at_B0_limit": false,
+  "sender_cpu_pct": 43.6,
+  "parallel": 1,
+  "validated": false
+ }
+]

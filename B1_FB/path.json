@@ -1,0 +1,22 @@
+[
+ {
+  "tag": "B1_FB",
+  "pmtu": 1500,
+  "pmtu_a_to_b": 1500,
+  "pmtu_b_to_a": 1500,
+  "rtt_min_ms": 0.76,
+  "rtt_avg_ms": 1.083,
+  "note": ""
+ },
+ {
+  "tag": "B1_FB",
+  "pmtu": 1500,
+  "pmtu_a_to_b": 1500,
+  "pmtu_b_to_a": 1500,
+  "rtt_min_ms": 0.76,
+  "rtt_avg_ms": 1.083,
+  "note": "",
+  "bb_payload_mbps": 836.239,
+  "bb_l1_mbps": 873.7
+ }
+]
